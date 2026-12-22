@@ -1,0 +1,6 @@
+node_modules/
+# This repository is public. Real family records stay out of it.
+app/data/family.json
+app/data/family/
+private/
+*.ged

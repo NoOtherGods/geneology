@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family tree</title>
+<meta name="claude:search" content="An interactive family tree and genealogy archive. People explore a coloured fan chart or pedigree of ancestors, zoom into source documents with highlighted passages and translations, and browse lifespans, a map of places and a written family history. They can import a GEDCOM file or add relatives. Pale page with green, tan, blue and pink branches.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Family Tree</h1>
+  <p id="demo" hidden>Fictional demo family</p>
+  <button id="search-open" class="pill">Search</button>
+  <button id="add-open" class="pill" aria-label="Add or import">Add</button>
+</header>
+<main>
+  <section id="v-tree"><svg id="fan" aria-label="Family tree chart"></svg></section>
+  <section id="v-artifacts" class="page" hidden></section>
+  <section id="v-timeline" class="page" hidden></section>
+  <section id="v-places" hidden><canvas id="map" aria-label="Map of family places"></canvas><div id="pins"></div><p id="mapnote"></p></section>
+  <section id="v-summary" class="page" hidden></section>
+</main>
+<nav class="pill" aria-label="Views">
+  <a href="#tree">Tree</a><a href="#artifacts">Artifacts</a><a href="#timeline">Timeline</a><a href="#places">Places</a><a href="#summary">Summary</a>
+</nav>
+<div id="tools"></div>
+<aside id="person" class="sheet" hidden aria-label="Person"></aside>
+<div id="viewer" hidden role="dialog" aria-label="Document"></div>
+<dialog id="search"><input id="q" type="search" placeholder="Search people, places and documents" autocomplete="off"><div id="hits"></div></dialog>
+<dialog id="add"></dialog>
+<script src="app.js"></script>
+</body>
+</html>
